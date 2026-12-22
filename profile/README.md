@@ -4,7 +4,7 @@
 
 Nous gardons l'électricité, l'internet et les données des cliniques et des écoles en service en RD Congo, et nous le montrons chaque mois, chiffres à l'appui.
 
-**[Voir le site](https://12-tech-intelligence.github.io/)** | **[Voir la simulation 3D](https://12-tech-intelligence.github.io/simulation/)** | **[Nous écrire sur LinkedIn](https://www.linkedin.com/company/12-tech-intelligence/)**
+**[Voir le site](https://12-tech-intelligence.github.io/)** | **[Support](https://12-tech-intelligence.github.io/support/)** | **[Voir la simulation 3D](https://12-tech-intelligence.github.io/simulation/)** | **[Nous écrire sur LinkedIn](https://www.linkedin.com/company/12-tech-intelligence/)**
 
 | Service | Ce que vous recevez |
 |---|---|
@@ -22,6 +22,6 @@ Projet en phase de lancement. Premiers diagnostics prévus à Kinshasa en 2027.
 
 We keep power, internet and data running for clinics and schools in the DR Congo, and we show it every month, in numbers.
 
-**[Visit the website](https://12-tech-intelligence.github.io/en/)** | **[See the 3D simulation (in French)](https://12-tech-intelligence.github.io/simulation/)** | **[Message us on LinkedIn](https://www.linkedin.com/company/12-tech-intelligence/)**
+**[Visit the website](https://12-tech-intelligence.github.io/en/)** | **[Support](https://12-tech-intelligence.github.io/en/support/)** | **[See the 3D simulation (in French)](https://12-tech-intelligence.github.io/simulation/)** | **[Message us on LinkedIn](https://www.linkedin.com/company/12-tech-intelligence/)**
 
 Early-stage venture, with a team across Kinshasa and Johannesburg. First diagnostics planned in Kinshasa in 2027.
